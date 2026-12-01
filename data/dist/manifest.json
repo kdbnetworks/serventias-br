@@ -1,12 +1,12 @@
 {
   "esquema": "serventias-br/manifesto@1",
   "dataset": "serventias-br",
-  "versao": "2026-11-25",
-  "gerado_em": "2026-11-25T21:22:14+00:00",
-  "coletado_em": "2026-11-25T21:22:12+00:00",
+  "versao": "2026-12-01",
+  "gerado_em": "2026-12-01T20:02:59+00:00",
+  "coletado_em": "2026-12-01T20:02:57+00:00",
   "coletado_entre": [
-    "2026-11-25T21:19:25+00:00",
-    "2026-11-25T21:22:12+00:00"
+    "2026-12-01T19:59:59+00:00",
+    "2026-12-01T20:02:57+00:00"
   ],
   "fonte": {
     "nome": "justica_aberta_api",
@@ -23,34 +23,34 @@
   },
   "arquivos": {
     "serventias.csv.gz": {
-      "bytes": 1339677,
-      "sha256": "d3384a146bcc0a2449509ddc7d845021cf85b5e5a96dfa59c6c36c7fb771d0b7",
-      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-11-25/serventias.csv.gz"
+      "bytes": 1340099,
+      "sha256": "89ac582c7a36b9699ec7b1505f5adc6357687d7646ac6a62681c5f6025a0ab25",
+      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-12-01/serventias.csv.gz"
     },
     "serventias.sqlite": {
-      "bytes": 13922304,
-      "sha256": "6b96ca6519f2ab626adce09ed8fb934f88c540189b05e3fc132496b673e7deab",
-      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-11-25/serventias.sqlite"
+      "bytes": 13950976,
+      "sha256": "26ec42ef9081c8df319507e2aa307f925caa314d27bc140dc67f5d867a9125b5",
+      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-12-01/serventias.sqlite"
     },
     "serventias.min.json": {
-      "bytes": 15020175,
-      "sha256": "12c32e1b379ac2381977889ac7b536bfb50299dae92da2960801533ef4e04bb0",
-      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-11-25/serventias.min.json"
+      "bytes": 15033839,
+      "sha256": "b2a3a3c93a4b2ad744f39afee074c17f6f933706d9a682eccd49d54921b8f064",
+      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-12-01/serventias.min.json"
     },
     "meta.json": {
       "bytes": 1382,
-      "sha256": "2dcf9c41e1491ce33cd054458d0eda1587549fdf1dcbf188350ff62512119c03",
-      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-11-25/meta.json"
+      "sha256": "d7ee0b9361a8357b852fc40999471083bdaecf119f0a6f2729dd02f681d85a39",
+      "url": "https://github.com/kdbnetworks/serventias-br/releases/download/v2026-12-01/meta.json"
     }
   },
   "contagens": {
     "serventias_unicas": 16272,
     "linhas_lidas": 16272,
-    "registro_imoveis": 4272,
-    "registro_imoveis_ativos": 3714,
+    "registro_imoveis": 4278,
+    "registro_imoveis_ativos": 3720,
     "por_status": {
-      "ATIVADA": 12108,
-      "DESATIVADA": 3826,
+      "ATIVADA": 12104,
+      "DESATIVADA": 3830,
       "EXTINTA": 338
     },
     "por_tipo_registro": {
