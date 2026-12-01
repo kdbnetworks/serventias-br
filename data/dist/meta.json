@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-25T21:22:14+00:00",
+  "gerado_em": "2026-12-01T20:02:59+00:00",
   "linhas_lidas": 16272,
   "serventias_unicas": 16272,
   "por_uf": {
@@ -32,16 +32,16 @@
     "TO": 338
   },
   "por_status": {
-    "ATIVADA": 12108,
-    "DESATIVADA": 3826,
+    "ATIVADA": 12104,
+    "DESATIVADA": 3830,
     "EXTINTA": 338
   },
   "por_situacao_juridica": {
-    "PROVIDA": 8743,
-    "VAGA": 5094,
+    "PROVIDA": 8739,
+    "VAGA": 5098,
     "NAO_INFORMADA": 2002,
-    "CONVERSAO_EM_DILIGENCIA": 349,
-    "SOB_INTERVENCAO": 77,
+    "CONVERSAO_EM_DILIGENCIA": 350,
+    "SOB_INTERVENCAO": 76,
     "VAGA_SUB_JUDICE": 7
   },
   "por_tipo_registro": {
@@ -53,18 +53,18 @@
   },
   "por_atribuicao": {
     "registro_civil_pn": 11379,
-    "notas": 10410,
-    "protesto": 4652,
-    "titulos_documentos": 4549,
-    "registro_civil_pj": 4498,
-    "registro_imoveis": 4272,
+    "notas": 10400,
+    "protesto": 4659,
+    "titulos_documentos": 4553,
+    "registro_civil_pj": 4502,
+    "registro_imoveis": 4278,
     "contratos_maritimos": 825,
     "distribuicao": 463
   },
   "por_tipo_cartorio": {
-    "PRIVATIZADO": 12924,
-    "OFICIALIZADO": 3280,
-    "PUBLICO": 68
+    "PRIVATIZADO": 12931,
+    "OFICIALIZADO": 3274,
+    "PUBLICO": 67
   },
   "fontes": {
     "justica_aberta_api": 16272
